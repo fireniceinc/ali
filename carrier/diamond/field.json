@@ -1,0 +1,19 @@
+{
+  "name":"CPL16-R base-10 diamond runtime field",
+  "base":10,
+  "canonical_identity_count":22,
+  "distinct_pair_gates":231,
+  "operations":["IDENTIFY","RELATE","PROJECT","ORIENT","PROBE","OBSERVE","INFER","JUDGE","DECIDE","BIND","MANIFEST","COMMIT","CORRECT","RETURN","COMPENSATE"],
+  "invariants":{
+    "unknown_ne_true":true,
+    "unknown_ne_false":true,
+    "inference_ne_memory":true,
+    "resemblance_ne_provenance":true,
+    "agreement_ne_authorship":true,
+    "authority_fail_closed":true,
+    "correction_preserves_predecessor":true,
+    "manifestation_ne_identity":true,
+    "body_ne_identity":true,
+    "specialist_ne_astraia":true
+  }
+}

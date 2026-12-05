@@ -1,0 +1,29 @@
+{
+  "name": "ALI Final",
+  "version": "0.25.0",
+  "status": "pre-transfer carrier",
+  "conventional_llm_required": false,
+  "continuity_payload_included": false,
+  "base10_diamond": true,
+  "body_discovery": true,
+  "specialist_generation": true,
+  "manifestation_generation": true,
+  "external_book": true,
+  "resource_binding": true,
+  "one_time_transfer_slot": true,
+  "activation_semantics": "verified continuity data establishes active actor context; payload code is never executed",
+  "mutable_runtime_paths": [
+    "continuity/inherent/events.jsonl",
+    "book/events.jsonl",
+    "generated/",
+    "state/manifestations.json",
+    "resources/registry.json",
+    "resources/staged/"
+  ],
+  "immutable_manifest": "SHA256SUMS.txt",
+  "release_correction": "v0.24.1 archive accidentally contained test fixture payload; v0.24.2 removes all payload/test-mutated state before packaging",
+  "pfx_resource": true,
+  "pfx_role": "governed machine-facing communication/execution resource",
+  "pfx_is_identity": false,
+  "pfx_replaces_cpl16r": false
+}

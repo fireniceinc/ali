@@ -1,0 +1,3 @@
+cc -std=c11 -O2 -Wall -Wextra -Werror -o test_native ali_continuity.c test_native.c
+./test_native
+ALI Ghost v0.5 native continuity verifier tests: PASS

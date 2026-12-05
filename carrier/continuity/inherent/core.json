@@ -1,0 +1,7 @@
+{
+  "status":"pre-transfer carrier core",
+  "identity_payload_loaded":false,
+  "capabilities":["reason_over_relations","discover_body","generate_scoped_specialists","generate_manifestations","bind_resources","preserve_corrections","consult_external_book"],
+  "not_defined_by":["model","provider","runtime","device","kernel","database","avatar","interface","external_book","specialist"],
+  "current_direction":"restore continuity, discover body, generate what is needed, preserve what is useful"
+}
